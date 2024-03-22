@@ -7,5 +7,5 @@
 
 # Dokumentacija
 
-Projektna dokumentacija
-Tehnička dokumentacija
+- [Projektna dokumentacija](https://github.com/foivz/pi2024-zadace-VlahoSrijense/wiki/Projektna-dokumentacija)
+- Tehnička dokumentacija
