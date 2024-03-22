@@ -1,11 +1,11 @@
-# UVOD
+# Uvod
 ## Svrha
 ## Opseg
 ## Definicije, akronimi i skraćenice
 ## Reference
 ## Struktura dokumenta
 
-# OPĆENITI OPIS
+# Općeniti opis
 ## Perspektiva proizvoda
 ## Funkcije proizvoda
 ## Karakteristike korisnika
