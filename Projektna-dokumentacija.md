@@ -120,6 +120,7 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 |*Način provjere*|Ovaj zahtjev je moguće provjeriti na način da korisnici mogu uspješno pregledavati svoje naručene obroke te da su prikazane informacije točne i ažurirane.|
 |*Prioritet [1-5]*|1|
 |*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+|*Skica*|Skica ovog zahtjeva se nalazi [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/2.png)|
 
 ## 3.2.	Zahtjevi u domeni unosa podataka
 |*Identifikator*|FZ-2|
@@ -129,6 +130,7 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 |*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo unijeti ocjenu za kvalitetu naručenog obroka i vidimo dali je to moguće ili ne.|
 |*Prioritet [1-5]*|1|
 |*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+|*Skica*|Skica ovog zahtjeva se nalazi [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/3.png)|
 
 |*Identifikator*|FZ-3|
 |-------------|---------------|
@@ -137,6 +139,7 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 |*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo unijeti ocjenu za količinu naručenog obroka i vidimo dali je to moguće ili ne.|
 |*Prioritet [1-5]*|1|
 |*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+|*Skica*|Skica ovog zahtjeva se nalazi [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/3.png)|
 
 |*Identifikator*|FZ-4|
 |-------------|---------------|
@@ -145,6 +148,7 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 |*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo unijeti komentar za naručeni obrok i vidimo dali je to moguće ili ne.|
 |*Prioritet [1-5]*|1|
 |*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+|*Skica*|Skica ovog zahtjeva se nalazi [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/3.png)|
 
 ## 3.3.	Zahtjevi u domeni izrade izvještaja
 |*Identifikator*|FZ-5|
@@ -181,6 +185,7 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 |*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da nakon naručenog obroka ocijenimo njegovu kvalitetu i količinu te provjerimo jesmo li dobili bodove ili nismo.|
 |*Prioritet [1-5]*|2|
 |*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+|*Skica*|Skica ovog zahtjeva se nalazi [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/2.png) NA skici je vidljiv broj bodova korisnika|
 
 ## 3.7. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje: 
