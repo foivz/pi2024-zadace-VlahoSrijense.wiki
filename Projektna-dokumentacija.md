@@ -74,7 +74,7 @@ Očekivane dobrobiti i poboljšanja uključuju povećanje zadovoljstva studenata
 
 [3]: "AAI Edu korisnički račun" Posjećeno: 21.03.2024. [Online]. Dostupno: https://moj.aaiedu.hr
 
-[4]: Dokument opisa problemske domene 
+[4]: Dokument opisa problemske domene [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/Zadatak%20-%20SCVZ.pdf)
 
 ## 1.5. Struktura dokumenta
 U drugom poglavlju kontekstualiziramo SCVZ Menza Plus aplikaciju, opisujući njegovu interakciju s korisnicima, drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nadalje, sažeto prezentiramo osnovne funkcije, karakteristike korisnika te potencijalna ograničenja koja mogu utjecati na razvoj softverskog rješenja.
