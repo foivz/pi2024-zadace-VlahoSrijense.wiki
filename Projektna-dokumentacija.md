@@ -33,39 +33,39 @@ Aplikacija se neće baviti financijskim transakcijama između korisnika i restor
 Očekivane dobrobiti i poboljšanja uključuju povećanje zadovoljstva studenata obrocima u studentskom restoranu, stalno poboljšanje kvalitete usluge i ponude hrane na temelju povratnih informacija studenata te smanjenje vremena čekanja tijekom kritičnih sati u menzi putem narudžbi unutar aplikacije.
 
 ## 1.3. Definicije, akronimi i skraćenice
-SCVZ - Studentski centar Varaždin, organizacija koja upravlja studentskim restoranom.
+- SCVZ - Studentski centar Varaždin, organizacija koja upravlja studentskim restoranom.
 
-Recenzija obroka - Ocjena i povratne informacije studenata o kvaliteti obroka koje su konzumirali.
+- Recenzija obroka - Ocjena i povratne informacije studenata o kvaliteti obroka koje su konzumirali.
 
-Ocjena obroka - Numerička ocjena koja opisuje zadovoljstvo studenata okusom i količinom hrane.
+- Ocjena obroka - Numerička ocjena koja opisuje zadovoljstvo studenata okusom i količinom hrane.
 
-À la carte - Na francuskom jeziku znači "prema jelovniku", označava mogućnost odabira pojedinačnih stavki iz ponude umjesto fiksnog obroka.
+- À la carte - Na francuskom jeziku znači "prema jelovniku", označava mogućnost odabira pojedinačnih stavki iz ponude umjesto fiksnog obroka.
 
-À la carte narudžbe - Narudžbe koje omogućuju korisnicima da odaberu pojedinačne stavke iz jelovnika umjesto fiksnog obroka.
+- À la carte narudžbe - Narudžbe koje omogućuju korisnicima da odaberu pojedinačne stavke iz jelovnika umjesto fiksnog obroka.
 
-X-ica - službena identifikacija koju studenti dobivaju od svoje visokoškolske ustanove i obično sadrži osnovne informacije o studentu, poput imena, prezimena, fotografije, JMABG-a, te ime visokoškolske ustanove.
+- X-ica - službena identifikacija koju studenti dobivaju od svoje visokoškolske ustanove i obično sadrži osnovne informacije o studentu, poput imena, prezimena, fotografije, JMABG-a, te ime visokoškolske ustanove.
 
-JMBAG – Jedinstveni matični broj akademskog građana. To je jedinstveni identifikacijski broj dodijeljen svakom studentu u Republici Hrvatskoj.
+- JMBAG – Jedinstveni matični broj akademskog građana. To je jedinstveni identifikacijski broj dodijeljen svakom studentu u Republici Hrvatskoj.
 
-Narudžba cijelog menija - Narudžba koja uključuje sve stavke iz jelovnika umjesto pojedinačnih jela.
+- Narudžba cijelog menija - Narudžba koja uključuje sve stavke iz jelovnika umjesto pojedinačnih jela.
 
-Modul za praćenje statusa narudžbe - Aplikacija koja omogućuje korisnicima praćenje statusa njihovih narudžbi u stvarnom vremenu.
+- Modul za praćenje statusa narudžbe - Aplikacija koja omogućuje korisnicima praćenje statusa njihovih narudžbi u stvarnom vremenu.
 
-Meni - Popis jela dostupnih u studentskom restoranu.
+- Meni - Popis jela dostupnih u studentskom restoranu.
 
-Jednokratna recenzija - Recenzija koja se može dati samo jednom za određenu narudžbu.
+- Jednokratna recenzija - Recenzija koja se može dati samo jednom za određenu narudžbu.
 
-Nagradi bodovi za recenzije - Nakon stvaranja recenzije, korisnicima se dodjeljuju poklon bodovi koji se mogu pretvoriti u kupone za plaćanje narudžbi.
+- Nagradi bodovi za recenzije - Nakon stvaranja recenzije, korisnicima se dodjeljuju poklon bodovi koji se mogu pretvoriti u kupone za plaćanje narudžbi.
 
-Kuponi - Voucheri koje korisnici mogu koristiti za plaćanje narudžbi u menzi.
+- Kuponi - Voucheri koje korisnici mogu koristiti za plaćanje narudžbi u menzi.
 
-Modul za izvještavanje - Zaposlenicima je omogućeno praćenje najpopularnijih jela te izvještavanje o brzini pripreme, što može sugerirati potrebu za prilagodbom ponude ili izbacivanjem određenih stavki iz À la carte ponude.
+- Modul za izvještavanje - Zaposlenicima je omogućeno praćenje najpopularnijih jela te izvještavanje o brzini pripreme, što može sugerirati potrebu za prilagodbom ponude ili izbacivanjem određenih stavki iz À la carte ponude.
 
-Indikator brzine pripreme - Mjera koja pokazuje koliko brzo se određeno jelo priprema u restoranu.
+- Indikator brzine pripreme - Mjera koja pokazuje koliko brzo se određeno jelo priprema u restoranu.
 
-ISSP - Informacijski sustav studentskih prava kojeg je razvilo Sveučilišni računski centar Sveučilišta u Zagrebu (Srce)
+- ISSP - Informacijski sustav studentskih prava kojeg je razvilo Sveučilišni računski centar Sveučilišta u Zagrebu (Srce)
 
-AAI Edu korisnički račun - Autentifikacijska i autorizacijska infrastruktura sustava znanosti i visokog obrazovanja u Republici Hrvatskoj kojeg je razvilo Sveučilišni računski centar Sveučilišta u Zagrebu (Srce)
+- AAI Edu korisnički račun - Autentifikacijska i autorizacijska infrastruktura sustava znanosti i visokog obrazovanja u Republici Hrvatskoj kojeg je razvilo Sveučilišni računski centar Sveučilišta u Zagrebu (Srce)
 
 ## 1.4. Reference
 [^1]: “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
