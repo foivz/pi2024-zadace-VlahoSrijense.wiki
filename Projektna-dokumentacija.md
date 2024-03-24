@@ -6,7 +6,7 @@ Struktura ovog dokumenta slijedi smjernice definirane u IEEE 830-1998 Recommende
 
 ## 1.2. Opseg
 Softversko rješenje nazvano "SCVZ Menza Plus" ima za cilj unaprijediti iskustvo studenata s obrocima u studentskom restoranu u Varaždinu putem implementacije potpuno novog informacijskog sustava. Ovo rješenje će biti primijenjeno u kontekstu upravljanja narudžbama, recenzijama obroka, praćenjem studentskih preferencija te generiranja izvještaja o performansama i potrebama restorana.
-Studenti će se u aplikaciju moći prijaviti preko svog AAI Edu korisničkog računa koji je povezan sa sustavom Informacijskim sustavom studentskih prava (ISSP) ili ručno na temelju JMBAG-a i unaprijed zadane lozinke. Aplikacija će omogućiti studentima da ocjenjuju kvalitetu i količinu obroka u rasponu od 1 do 5 te praćenje ocjena pojedinih jela. Korisnici će na kraju moći ostaviti svoj vlastiti komentar na jelo koje ocjenjuju. Da bi se spriječila zloupotreba sustava, student može recenzirati svaku narudžbu samo jednom, pri čemu u sustavu mora postojati narudžba povezana s tim studentom za određeno jelo kako bi dao recenziju. Dodatno, svaki student koji recenzira obrok unutar 24 sata od konzumacije bit će nagrađen poklon bodovima koji se mogu pretvoriti u kupone. Kuponi se mogu iskoristiti za plaćanje sljedećih obroka, te se nakon plaćanja smanjuje saldo kupona. Također će biti implementirana mogućnost naručivanja à la carte obroka putem aplikacije kako bi se smanjilo vrijeme čekanja. Aplikacija će omogućiti korisnicima praćenje statusa svojih narudžbi mogući statusi prikazani su u sljedećoj tablici [3][4].
+Studenti će se u aplikaciju moći prijaviti preko svog AAI Edu korisničkog računa koji je povezan sa sustavom Informacijskim sustavom studentskih prava (ISSP) ili ručno na temelju JMBAG-a i unaprijed zadane lozinke. Aplikacija će omogućiti studentima da ocjenjuju kvalitetu i količinu obroka u rasponu od 1 do 5 te praćenje ocjena pojedinih jela. Korisnici će na kraju moći ostaviti svoj vlastiti komentar na jelo koje ocjenjuju. Da bi se spriječila zloupotreba sustava, student može recenzirati svaku narudžbu samo jednom, pri čemu u sustavu mora postojati narudžba povezana s tim studentom za određeno jelo kako bi dao recenziju. Dodatno, svaki student koji recenzira obrok unutar 24 sata od konzumacije bit će nagrađen poklon bodovima koji se mogu pretvoriti u kupone. Kuponi se mogu iskoristiti za plaćanje sljedećih obroka, te se nakon plaćanja smanjuje saldo kupona. Također će biti implementirana mogućnost naručivanja à la carte obroka putem aplikacije kako bi se smanjilo vrijeme čekanja. Aplikacija će omogućiti korisnicima praćenje statusa svojih narudžbi mogući statusi prikazani su u sljedećoj tablici [2][3].
 
 
 |**Statusi**|
@@ -16,7 +16,7 @@ Studenti će se u aplikaciju moći prijaviti preko svog AAI Edu korisničkog ra�
 |Jelo pripremljeno|
 |Posluženo|
 
-Osim narudžbi putem aplikacije zaposlenici će moći evidentirati uobičajene narudžbe napravljene na blagajni, a pri tome mora se zabilježiti kojem studentu narudžba pripada prema identifikacijskom broju X-ice (tj. prema JMBAG-u). Radi lakše evidencije, aplikacija će omogućiti samo upis narudžbe cijelog menija. Neće biti moguće naručivati pojedine stavke. Zaposlenici menze moći će definirati katalog svih dostupnih jela prema popisu jela koji se nalazi na stranicama informacijskog sustava studentskih prava (ISSP) [2]. Za svaki dan u tjednu definirat će se tri menija, gdje svaki od njih mora imati po jednu od stavki iz svake od sljedećih kategorija:
+Osim narudžbi putem aplikacije zaposlenici će moći evidentirati uobičajene narudžbe napravljene na blagajni, a pri tome mora se zabilježiti kojem studentu narudžba pripada prema identifikacijskom broju X-ice (tj. prema JMBAG-u). Radi lakše evidencije, aplikacija će omogućiti samo upis narudžbe cijelog menija. Neće biti moguće naručivati pojedine stavke. Zaposlenici menze moći će definirati katalog svih dostupnih jela prema popisu jela koji se nalazi na stranicama informacijskog sustava studentskih prava (ISSP) [4]. Za svaki dan u tjednu definirat će se tri menija, gdje svaki od njih mora imati po jednu od stavki iz svake od sljedećih kategorija:
 
 |**Stavke menija**|
 |------------|
@@ -70,11 +70,11 @@ Očekivane dobrobiti i poboljšanja uključuju povećanje zadovoljstva studenata
 ## 1.4. Reference
 [1]: “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Dostupno: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
 
-[2]: "Popis jela" ISSP, Posjećeno: 21.03.2024. [Online]. Dostupno: https://issp.srce.hr/home/popisjela
+[2]: Dokument opisa problemske domene [Dostupno ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/Zadatak%20-%20SCVZ.pdf)
 
-[3]: "AAI Edu korisnički račun" Posjećeno: 21.03.2024. [Online]. Dostupno: https://moj.aaiedu.hr
+[3]:"AAI Edu korisnički račun" Posjećeno: 21.03.2024. [Online]. Dostupno: https://moj.aaiedu.hr
 
-[4]: Dokument opisa problemske domene [Dostupno ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/Zadatak%20-%20SCVZ.pdf)
+[4]: "Popis jela" ISSP, Posjećeno: 21.03.2024. [Online]. Dostupno: https://issp.srce.hr/home/popisjela
 
 ## 1.5. Struktura dokumenta
 U drugom poglavlju kontekstualiziramo SCVZ Menza Plus aplikaciju, opisujući njegovu interakciju s korisnicima, drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nadalje, sažeto prezentiramo osnovne funkcije, karakteristike korisnika te potencijalna ograničenja koja mogu utjecati na razvoj softverskog rješenja.
