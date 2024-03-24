@@ -83,16 +83,61 @@ U trećem poglavlju definiramo funkcionalne zahtjeve za SCVZ Menza Plus aplikaci
 U petom poglavlju vizualno prikazujemo interakciju korisnika s SCVZ Menza Plus-om putem skica grafičkog korisničkog sučelja.
 
 
-# Općeniti opis
-## Perspektiva proizvoda
-## Funkcije proizvoda
-## Karakteristike korisnika
-## Ograničenja
-## Pretpostavke i ovisnosti
-## Ostalo
+# 2. Općeniti opis
+## 2.1. Perspektiva proizvoda
+Aplikacija "SCVZ Menza Plus" osmišljena je kako bi poboljšala iskustvo studenata sa obrocima u Studentskom restoranu Varaždin kroz implementaciju potpuno novog informacijskog sustava. Cilj mu je upravljati narudžbama, pregledima jela, pratiti preferencije studenata i generirati izvješća o učinku i potrebama restorana. Sama aplikacija glavnu komunikaciju ima sa informacijskim sustavom studentskih prava (ISSP) koji služi za autentifikaciju studenata, omogućavajući korisnicima da se prijave putem svojih AAI Edu računa povezanih s ISSP-om. Za komunikaciju između aplikacije i ISSP-a može se odvijati preko API-ja (programska sučelja aplikacije) koje pruža ISSP za provjeru autentičnosti korisnika ili se mogu koristiti standardni web protokoli poput HTTP(S), a za ažuriranje statusa narudžbe u stvarnom vremenu, mogu se koristiti WebSocket ili slični protokoli. Također jedna od važnijih komunikacija je i sa sustavom za upravljanje bazom podataka (DBMS) koja služi za pohranu i upravljanje korisničkim podacima, narudžbama, recenzijama obroka i drugim relevantnim informacijama. Aplikacija radi i komunicira sa određenom operacijskim sustavom i komunicira s web-uslugama za provjeru autentičnosti, dohvaćanje podataka od ISSP-a i potencijalno za obavijesti i druge funkcije. Komunikacija sa hardverom je također vrlo bitna kod bilježenja narudžbi na blagajni. Sustav mora biti optimiziran i mora se integrirati sa čitaćem kartica koji čita podatke sa X-ice ili sa barkod čitačem koji skenira digitalnu X-icu osiguravajući da se narudžbe ispravno pripisuju studentima. 
+## 2.2. Funkcije proizvoda
+Glavne funkcije budućeg softverskog rješenja "SCVZ Menza Plus" uključuju:
+- Recenziranje obroka
+- Nagrađivanje korisnika
+- Narudžba hrane 
+- Evidencija i prikaz narudžbi
+- Izvještavanje i analiza
 
-# Funkcionalni zahtjevi
+## 2.3. Karakteristike korisnika
+Korisnici budućeg softverskog rješenja "SCVZ Menza Plus" su studenti, zaposlenici menze i voditelj menze. Softver će koristiti studenti koji se hrane u studentskom restoranu u Varaždinu. Studenti će koristiti aplikaciju svakodnevno ili barem redovito tijekom studija. Oni se mogu razlikovati u razini tehničke pismenosti i iskustva s korištenjem aplikacija, ali većina će biti digitalno pismena i vješta u korištenju aplikacije.
+
+Zaposlenici menze obavljaju zadatke kao što su priprema obroka, određivanje menija prema popisu jela, evidentiranje narudžbi i vođenje računa o stanju zaliha. Svaki zaposlenik ima različite zadatke i različite razine odgovornosti u procesu upravljanja restoranom. Oni će koristiti softver tijekom radnog vremena, što može biti svakodnevno ili prema rasporedu smjena.
+
+Voditelj menze ima nadzor nad svim aspektima poslovanja restorana, uključujući upravljanje osobljem, jelovnikom i analizom performansi. On se razlikuje se od ostalih zaposlenika po razini odgovornosti i ovlasti te će on redovito koristiti softver kako bi pratio performanse restorana i donosio strateške odluke.
+
+## 2.4. Ograničenja
+Ograničenja koja mogu utjecati na razvoj softverskog rješenja "SCVZ Menza Plus" uključuju zakonske regulative, sigurnosne politike, pouzdanost, hardverska ograničenja prilikom korištenja na različitim uređajima i tehnička podrška. Kako softversko rješenje "SCVZ Menza Plus" podrazumijeva rad sa privatnim podatcima korisnika potrebno je osigurati da prikupljanje, pohrana i obrada podataka o korisnicima i njihovim recenzijama obroka budu u skladu s GDPR-om. Također je potrebno implementirati sigurnosne mehanizme za zaštitu korisničkih podataka, kao i zaštita od neovlaštenog pristupa sustavu. Bitno je da se osigura pouzdanost u smislu točnosti narudžbi, integriteta podataka i dostupnosti sustava. Ukoliko se aplikacija koristi na mobilnim uređajima, potrebno je uzeti u obzir ograničenja kao što su memorija, procesor i povezivost, kako bi se osiguralo glatko iskustvo korištenja. Osim toga aplikacija mora podržavati različite operativne sustave i platforme kako bi aplikacija bila dostupna širokom krugu korisnika.
+## 2.5. Pretpostavke i ovisnosti
+Postoje različite pretpostavke i ovisnosti koje bi mogle utjecati na zahtjeve softverskog rješenja "SCVZ Menza Plus". Naime, mogućnost promjene zakonskih zahtjeva mogla bi zahtijevati prilagodbu softvera radi usklađenosti. Osim toga, eventualni izlazak novih verzija API-ja s promijenjenim sučeljima ili funkcionalnostima također bi zahtijevao prilagodbu softvera kako bi nastavio ispravno funkcionirati. Tehnološke promjene također bi se u budućnosti mogle dogoditi, što bi rezultiralo potrebom za nadogradnjom ili prilagodbom softvera kako bi ostao kompatibilan i učinkovit. Promjene u poslovnom modelu ili u preferencijama korisnika bi mogle zahtijevati prilagodbu funkcionalnosti softvera kako bi podržao nove zahtjeve od novog modela ili od korisnika.
+## 2.6. Ostalo
+Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju "SCVZ Menza Plus" obuhvaćaju potrebu za intuitivnim i jednostavnim korisničkim sučeljem. To je ključno kako bi korisnici mogli lako naručivati obroke, ocjenjivati ih i pratiti status svojih narudžbi.
+
+# 3. Funkcionalni zahtjevi
+## 3.1. Zahtjevi u domeni prikaza dohvaćenih podataka
+|*Identifikator|FZ-1*|
+|-------------|---------------|
+|*Zahtjev*|Sustav će omogućiti voditelju uvid u stanje u modulu za izvještavanje.|
+|*Obrazloženje*|Mezo će pokazati evidentirane recenzije o nedavnim obrocima te koliko su popularna odrećena jela.|
+|*Način provjere*|Modul za izvještavanje bi mogao pokazati brzinu pripreme jela. To može biti indikator da se neka jela mogu unaprijed pripremiti, prilagoditi ili u potpunosti izpaciti iz menija.|
+|*Prioritet [1-5]*|1|
+|*Izvor*|Studentski centar Varaždin (SCVZ)|
+
 ## Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje: 
+
+- FZ-1 - Sustav će omogućiti korisnicima pregled naručenih obroka u sustavu
+
+- FZ-2 - Sustav će omogućiti korisnicima unos ocjene za kvalitetu naručenog obroka
+
+- FZ-3 - Sustav će omogućiti korisnicima unos ocjene za količinu naručenog obroka
+
+- FZ-4 - Sustav će omogućiti korisnicima unos komentara za naručeni obrok
+ 
+- FZ-5 - Sustav će omogućiti korisnicima (voditeljima menze) mjesečno izvješće o povratnim informacijama za pojedini obrok
+
+U narednim verzijama planirana je realizacija ostalih zahtjeva: 
+
+- FZ-6 - Sustav će omogućiti korisnicima prikaz najbolje ocijenjenog obroka u promatranom tjednu
+
+- FZ-7 - Sustav će omogućiti korisnicima naručivanje à la carte obroka
+
+- FZ-8 - Sustav će omogućiti korisnicima dodjelu bodova na temelju recenziranja naručenih obroka
 
 # Nefunkcionalni zahtjevi 
 ## Izgled softvera
