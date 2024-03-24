@@ -1,4 +1,4 @@
-# Specifikacija softverskih zahtjeva Sustava za praćenje narudžbi u studentskom restoranu
+# Specifikacija softverskih zahtjeva za "SCVZ Menza Plus" Sustav za praćenje narudžbi u studentskom restoranu
 
 - Kolegij: Programsko inženjerstvo
 - Akademska godina: 2023./2024.
