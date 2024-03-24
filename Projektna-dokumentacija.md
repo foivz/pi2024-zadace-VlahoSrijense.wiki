@@ -69,8 +69,11 @@ AAI Edu korisnički račun - Autentifikacijska i autorizacijska infrastruktura s
 
 ## 1.4. Reference
 [^1]: “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
+
 2. Dokument opisa problemske domene 
+
 3. Popis jela https://issp.srce.hr/home/popisjela
+
 4. AAI Edu: https://moj.aaiedu.hr
 
 ## 1.5. Struktura dokumenta
