@@ -9,7 +9,7 @@ Softversko rješenje nazvano "SCVZ Menza Plus" ima za cilj unaprijediti iskustvo
 Studenti će se u aplikaciju moći prijaviti preko svog AAI Edu korisničkog računa koji je povezan sa sustavom Informacijskim sustavom studentskih prava (ISSP) ili ručno na temelju JMBAG-a i unaprijed zadane lozinke. Aplikacija će omogućiti studentima da ocjenjuju kvalitetu i količinu obroka u rasponu od 1 do 5 te praćenje ocjena pojedinih jela. Korisnici će na kraju moći ostaviti svoj vlastiti komentar na jelo koje ocjenjuju. Da bi se spriječila zloupotreba sustava, student može recenzirati svaku narudžbu samo jednom, pri čemu u sustavu mora postojati narudžba povezana s tim studentom za određeno jelo kako bi dao recenziju. Dodatno, svaki student koji recenzira obrok unutar 24 sata od konzumacije bit će nagrađen poklon bodovima koji se mogu pretvoriti u kupone. Kuponi se mogu iskoristiti za plaćanje sljedećih obroka, te se nakon plaćanja smanjuje saldo kupona. Također će biti implementirana mogućnost naručivanja à la carte obroka putem aplikacije kako bi se smanjilo vrijeme čekanja. Aplikacija će omogućiti korisnicima praćenje statusa svojih narudžbi mogući statusi prikazani su u sljedećoj tablici [2][3][4].
 
 
-|Statusi|
+|**Statusi**|
 |------------|
 |Narudžba zadana|
 |U obradi|
@@ -18,7 +18,7 @@ Studenti će se u aplikaciju moći prijaviti preko svog AAI Edu korisničkog ra�
 
 Osim narudžbi putem aplikacije zaposlenici će moći evidentirati uobičajene narudžbe napravljene na blagajni, a pri tome mora se zabilježiti kojem studentu narudžba pripada prema identifikacijskom broju X-ice (tj. prema JMBAG-u). Radi lakše evidencije, aplikacija će omogućiti samo upis narudžbe cijelog menija. Neće biti moguće naručivati pojedine stavke. Zaposlenici menze moći će definirati katalog svih dostupnih jela prema popisu jela koji se nalazi na stranicama informacijskog sustava studentskih prava (ISSP). Za svaki dan u tjednu definirat će se tri menija, gdje svaki od njih mora imati po jednu od stavki iz svake od sljedećih kategorija:
 
-|Stavke menija|
+|**Stavke menija**|
 |------------|
 |Juha|
 |Glavno jelo|
