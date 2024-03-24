@@ -218,4 +218,11 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 # 5. Skice zaslona
+## 5.1. Skica zaslona: Prijava u aplikaciju
+![1. slika: Login stranica](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/1.png)
 
+## 5.2. Skica zaslona: Popis naručenih obroka
+![1. slika: Login stranica](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/2.png)
+
+## 5.2. Skica zaslona: Recenzija obroka
+![1. slika: Login stranica](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/3.png)
