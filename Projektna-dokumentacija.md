@@ -185,7 +185,7 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 |*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da nakon naručenog obroka ocijenimo njegovu kvalitetu i količinu te provjerimo jesmo li dobili bodove ili nismo.|
 |*Prioritet [1-5]*|2|
 |*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
-|*Skica*|Skica ovog zahtjeva se nalazi [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/2.png) NA skici je vidljiv broj bodova korisnika|
+|*Skica*|Skica ovog zahtjeva se nalazi [ovdje](https://github.com/foivz/pi2024-zadace-VlahoSrijense/blob/master/Documentation/2.png). Na skici je vidljiv broj bodova korisnika.|
 
 ## 3.7. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje: 
