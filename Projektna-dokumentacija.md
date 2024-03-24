@@ -113,15 +113,77 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 
 # 3. Funkcionalni zahtjevi
 ## 3.1. Zahtjevi u domeni prikaza dohvaćenih podataka
-|*Identifikator|FZ-1*|
+|*Identifikator*|FZ-1|
 |-------------|---------------|
-|*Zahtjev*|Sustav će omogućiti voditelju uvid u stanje u modulu za izvještavanje.|
-|*Obrazloženje*|Mezo će pokazati evidentirane recenzije o nedavnim obrocima te koliko su popularna odrećena jela.|
-|*Način provjere*|Modul za izvještavanje bi mogao pokazati brzinu pripreme jela. To može biti indikator da se neka jela mogu unaprijed pripremiti, prilagoditi ili u potpunosti izpaciti iz menija.|
+|*Zahtjev*|Sustav će omogućiti korisnicima pregled naručenih obroka u sustavu|
+|*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost koja omogućuje korisnicima da vide informacije o svojim naručenim obrocima unutar sustava. Ovo uključuje prikaz relevantnih detalja o narudžbama, kao što su status narudžbe, vrijeme naručivanja itd.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti na način da korisnici mogu uspješno pregledavati svoje naručene obroke te da su prikazane informacije točne i ažurirane.|
 |*Prioritet [1-5]*|1|
-|*Izvor*|Studentski centar Varaždin (SCVZ)|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
 
-## Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+## 3.2.	Zahtjevi u domeni unosa podataka
+|*Identifikator*|FZ-2|
+|-------------|---------------|
+|*Zahtjev*|Sustav će omogućiti korisnicima unos ocjene za kvalitetu naručenog obroka|
+|*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost koja omogućuje korisnicima da unesu ocjenu kvalitete obroka u sustav.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo unijeti ocjenu za kvalitetu naručenog obroka i vidimo dali je to moguće ili ne.|
+|*Prioritet [1-5]*|1|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+
+|*Identifikator*|FZ-3|
+|-------------|---------------|
+|*Zahtjev*|Sustav će omogućiti korisnicima unos ocjene za količinu naručenog obroka|
+|*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost koja omogućuje korisnicima da unesu ocjenu količine obroka u sustav.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo unijeti ocjenu za količinu naručenog obroka i vidimo dali je to moguće ili ne.|
+|*Prioritet [1-5]*|1|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+
+|*Identifikator*|FZ-4|
+|-------------|---------------|
+|*Zahtjev*|Sustav će omogućiti korisnicima unos komentara za naručeni obrok|
+|*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost koja omogućuje korisnicima da unesu komentar za naručeni obrok u sustav.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo unijeti komentar za naručeni obrok i vidimo dali je to moguće ili ne.|
+|*Prioritet [1-5]*|1|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+
+## 3.3.	Zahtjevi u domeni izrade izvještaja
+|*Identifikator*|FZ-5|
+|-------------|---------------|
+|*Zahtjev*|Sustav će omogućiti korisnicima (voditeljima menze) mjesečno izvješće o povratnim informacijama za pojedini obrok|
+|*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost sustava koja omogućuje voditeljima menze generiranje mjesečnog izvješća koje sadrži povratne informacije od korisnika o pojedinim obrocima.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo generirati mjesečno izvješće o povratnim informacijama za pojedini obrok i vidimo dali je sustav uspio iz generirati traženo izvješće ili ne.|
+|*Prioritet [1-5]*|1|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+
+## 3.4.	Zahtjevi u domeni prikaza statističkih podataka
+|*Identifikator*|FZ-6|
+|-------------|---------------|
+|*Zahtjev*|Sustav će omogućiti korisnicima prikaz najbolje ocijenjenog obroka u promatranom tjednu|
+|*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost sustava koja omogućuje korisnicima da vide obrok koji je primio najbolju ocjenu tijekom određenog tjedna, što je statistička informacija o ocjenama obroka.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da vidimo da li sustav prikazuje točne informacije o najbolje ocijenjenom obroku u promatranom tjednu ili ne.|
+|*Prioritet [1-5]*|3|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+
+## 3.5.	Zahtjevi u domeni funkcionalnosti korisničkog sučelja
+|*Identifikator*|FZ-7|
+|-------------|---------------|
+|*Zahtjev*|
+Sustav će omogućiti korisnicima naručivanje à la carte obroka|
+|*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost sustava koja omogućuje korisnicima da odaberu i naruče pojedinačne stavke obroka umjesto cijelog menija.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo naručiti à la carte obrok i vidjeti da li narudžba stiže u obradu.|
+|*Prioritet [1-5]*|2|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+
+## 3.6.	Zahtjevi u domeni upravljanja korisničkim iskustvom
+|*Identifikator*|FZ-8|
+|-------------|---------------|
+|*Zahtjev*|Sustav će omogućiti korisnicima dodjelu bodova na temelju recenziranja naručenih obroka|
+|*Obrazloženje*|Ovaj zahtjev opisuje funkcionalnost sustava koja omogućuje korisnicima da dodijele bodove recenziranjem naručenih obroka. To znači da svaki korisnik koji ocjeni naručeni obrok u roku od 24 sata dobivaj bodove kao nagradu.|
+|*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da nakon naručenog obroka ocijenimo njegovu kvalitetu i količinu te provjerimo jesmo li dobili bodove ili nismo.|
+|*Prioritet [1-5]*|2|
+|*Izvor*|Zahtjev je podnio Studentski centar Varaždin (SCVZ)|
+
+## 3.7. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje: 
 
 - FZ-1 - Sustav će omogućiti korisnicima pregled naručenih obroka u sustavu
@@ -142,13 +204,18 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 
 - FZ-8 - Sustav će omogućiti korisnicima dodjelu bodova na temelju recenziranja naručenih obroka
 
-# Nefunkcionalni zahtjevi 
-## Izgled softvera
-## Upotrebljivost softvera
-## Performanse softvera
-## Izvođenje softvera i okruženje
-## Sigurnost i privatnost
-## Ostalo
+# 4. Nefunkcionalni zahtjevi 
+## 4.1. Izgled softvera
+- NFZ-1 – Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja. 
 
-# Skice zaslona
+- NFZ-2 – Sustav će pratiti formalan/korporativni stil grafičkog sučelja.
+
+- NFZ-3 – Sustav će koristiti boje sa logotipa aplikacije
+
+## 4.2. Sigurnost i privatnost
+- NFZ-9 – Sustav će upotrebljavati podatke o studentima u skladu sa odredbama GDPR-a.
+## 4.3. Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+# 5. Skice zaslona
 
