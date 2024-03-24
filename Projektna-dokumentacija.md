@@ -2,11 +2,11 @@
 ## 1.1. Svrha
 Specifikacija softverskih zahtjeva za softver namijenjen praćenju preferencija studenata i kvalitete hrane u studentskom restoranu Studentskog centra Varaždin (SCVZ) je dokument koji je sastavljen na temelju inicijalnih korisničkih zahtjeva od strane Studentskog centra Varaždin (SCVZ). Glavna svrha ovog dokumenta je pružiti smjernice projekt menadžerima, dizajnerima, programerima i testerima kako bi razvili, dizajnirali, implementirali i provjerili softversko rješenje u skladu s postavljenim zahtjevima. Također, ovaj dokument služi kao osnova ugovora između naručitelja (SCVZ) i izvođača (odabranog poduzeća). Stoga, ciljana publika ovog dokumenta obuhvaća naručitelje, kao i članove projektnog tima.
 
-Struktura ovog dokumenta slijedi smjernice definirane u IEEE 830-1998 Recommended Practice for Software Requirements Specifications.[^1]
+Struktura ovog dokumenta slijedi smjernice definirane u IEEE 830-1998 Recommended Practice for Software Requirements Specifications[1].
 
 ## 1.2. Opseg
 Softversko rješenje nazvano "SCVZ Menza Plus" ima za cilj unaprijediti iskustvo studenata s obrocima u studentskom restoranu u Varaždinu putem implementacije potpuno novog informacijskog sustava. Ovo rješenje će biti primijenjeno u kontekstu upravljanja narudžbama, recenzijama obroka, praćenjem studentskih preferencija te generiranja izvještaja o performansama i potrebama restorana.
-Studenti će se u aplikaciju moći prijaviti preko svog AAI Edu korisničkog računa koji je povezan sa sustavom Informacijskim sustavom studentskih prava (ISSP) ili ručno na temelju JMBAG-a i unaprijed zadane lozinke. Aplikacija će omogućiti studentima da ocjenjuju kvalitetu i količinu obroka u rasponu od 1 do 5 te praćenje ocjena pojedinih jela. Korisnici će na kraju moći ostaviti svoj vlastiti komentar na jelo koje ocjenjuju. Da bi se spriječila zloupotreba sustava, student može recenzirati svaku narudžbu samo jednom, pri čemu u sustavu mora postojati narudžba povezana s tim studentom za određeno jelo kako bi dao recenziju. Dodatno, svaki student koji recenzira obrok unutar 24 sata od konzumacije bit će nagrađen poklon bodovima koji se mogu pretvoriti u kupone. Kuponi se mogu iskoristiti za plaćanje sljedećih obroka, te se nakon plaćanja smanjuje saldo kupona. Također će biti implementirana mogućnost naručivanja à la carte obroka putem aplikacije kako bi se smanjilo vrijeme čekanja. Aplikacija će omogućiti korisnicima praćenje statusa svojih narudžbi mogući statusi prikazani su u sljedećoj tablici.
+Studenti će se u aplikaciju moći prijaviti preko svog AAI Edu korisničkog računa koji je povezan sa sustavom Informacijskim sustavom studentskih prava (ISSP) ili ručno na temelju JMBAG-a i unaprijed zadane lozinke. Aplikacija će omogućiti studentima da ocjenjuju kvalitetu i količinu obroka u rasponu od 1 do 5 te praćenje ocjena pojedinih jela. Korisnici će na kraju moći ostaviti svoj vlastiti komentar na jelo koje ocjenjuju. Da bi se spriječila zloupotreba sustava, student može recenzirati svaku narudžbu samo jednom, pri čemu u sustavu mora postojati narudžba povezana s tim studentom za određeno jelo kako bi dao recenziju. Dodatno, svaki student koji recenzira obrok unutar 24 sata od konzumacije bit će nagrađen poklon bodovima koji se mogu pretvoriti u kupone. Kuponi se mogu iskoristiti za plaćanje sljedećih obroka, te se nakon plaćanja smanjuje saldo kupona. Također će biti implementirana mogućnost naručivanja à la carte obroka putem aplikacije kako bi se smanjilo vrijeme čekanja. Aplikacija će omogućiti korisnicima praćenje statusa svojih narudžbi mogući statusi prikazani su u sljedećoj tablici[2][3][4].
 
 
 |Statusi|
@@ -68,13 +68,13 @@ Očekivane dobrobiti i poboljšanja uključuju povećanje zadovoljstva studenata
 - AAI Edu korisnički račun - Autentifikacijska i autorizacijska infrastruktura sustava znanosti i visokog obrazovanja u Republici Hrvatskoj kojeg je razvilo Sveučilišni računski centar Sveučilišta u Zagrebu (Srce)
 
 ## 1.4. Reference
-[^1]: “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
+[1]: “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Dostupno: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
 
-2. Dokument opisa problemske domene 
+[2]: "Popis jela" ISSP, Posjećeno: 21.03.2024. [Online]. Dostupno: https://issp.srce.hr/home/popisjela
 
-3. Popis jela https://issp.srce.hr/home/popisjela
+[3]: "AAI Edu korisnički račun" Posjećeno: 21.03.2024. [Online]. Dostupno: https://moj.aaiedu.hr
 
-4. AAI Edu: https://moj.aaiedu.hr
+[4]: Dokument opisa problemske domene 
 
 ## 1.5. Struktura dokumenta
 U drugom poglavlju kontekstualiziramo SCVZ Menza Plus aplikaciju, opisujući njegovu interakciju s korisnicima, drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nadalje, sažeto prezentiramo osnovne funkcije, karakteristike korisnika te potencijalna ograničenja koja mogu utjecati na razvoj softverskog rješenja.
