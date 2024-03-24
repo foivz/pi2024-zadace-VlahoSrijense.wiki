@@ -167,8 +167,7 @@ Ostali važni aspekti u problematičnoj domeni i budućem softverskom rješenju 
 ## 3.5.	Zahtjevi u domeni funkcionalnosti korisničkog sučelja
 |*Identifikator*|FZ-7|
 |-------------|---------------|
-|*Zahtjev*|
-Sustav će omogućiti korisnicima naručivanje à la carte obroka|
+|*Zahtjev*|Sustav će omogućiti korisnicima naručivanje à la carte obroka|
 |*Obrazloženje*|Ovaj zahtjev se odnosi na funkcionalnost sustava koja omogućuje korisnicima da odaberu i naruče pojedinačne stavke obroka umjesto cijelog menija.|
 |*Način provjere*|Ovaj zahtjev je moguće provjeriti tako da pokušamo naručiti à la carte obrok i vidjeti da li narudžba stiže u obradu.|
 |*Prioritet [1-5]*|2|
