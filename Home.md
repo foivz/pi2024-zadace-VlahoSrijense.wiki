@@ -7,5 +7,5 @@
 
 # Dokumentacija
 
-- [Projektna dokumentacija](https://github.com/foivz/pi2024-zadace-VlahoSrijense/wiki/Projektna-dokumentacija)
+- [1. Projektna dokumentacija](https://github.com/foivz/pi2024-zadace-VlahoSrijense/wiki/Projektna-dokumentacija)
 - [2. Specifikacija dizajna programskog proizvoda SCVZ Menza](https://github.com/foivz/pi2024-zadace-VlahoSrijense/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-SCVZ-Menza)
